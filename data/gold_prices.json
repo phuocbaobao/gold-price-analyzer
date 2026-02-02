@@ -1,0 +1,3174 @@
+{
+  "prices": [
+    {
+      "id": 61,
+      "date": "2026-01-01",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 15030000,
+      "sell_price": 15280000,
+      "created_at": "2026-02-02 14:28:20"
+    },
+    {
+      "id": 62,
+      "date": "2026-01-01",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 14980000,
+      "sell_price": 15280000,
+      "created_at": "2026-02-02 14:28:20"
+    },
+    {
+      "id": 63,
+      "date": "2026-01-01",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 14980000,
+      "sell_price": 15280000,
+      "created_at": "2026-02-02 14:28:20"
+    },
+    {
+      "id": 64,
+      "date": "2026-01-01",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 14970000,
+      "sell_price": 15270000,
+      "created_at": "2026-02-02 14:28:20"
+    },
+    {
+      "id": 65,
+      "date": "2026-01-01",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 14800000,
+      "sell_price": 15200000,
+      "created_at": "2026-02-02 14:28:20"
+    },
+    {
+      "id": 66,
+      "date": "2026-01-01",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 14790000,
+      "sell_price": 15190000,
+      "created_at": "2026-02-02 14:28:20"
+    },
+    {
+      "id": 67,
+      "date": "2026-01-01",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 14652000,
+      "sell_price": 15048000,
+      "created_at": "2026-02-02 14:28:20"
+    },
+    {
+      "id": 68,
+      "date": "2026-01-01",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 14504000,
+      "sell_price": 14896000,
+      "created_at": "2026-02-02 14:28:20"
+    },
+    {
+      "id": 69,
+      "date": "2026-01-01",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 14800000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:20"
+    },
+    {
+      "id": 70,
+      "date": "2026-01-01",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 14790000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:20"
+    },
+    {
+      "id": 71,
+      "date": "2026-01-01",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 269700,
+      "sell_price": 278000,
+      "created_at": "2026-02-02 14:28:20"
+    },
+    {
+      "id": 72,
+      "date": "2026-01-01",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 269700,
+      "sell_price": 317300,
+      "created_at": "2026-02-02 14:28:20"
+    },
+    {
+      "id": 73,
+      "date": "2026-01-02",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 15080000,
+      "sell_price": 15280000,
+      "created_at": "2026-02-02 14:28:21"
+    },
+    {
+      "id": 74,
+      "date": "2026-01-02",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 15050000,
+      "sell_price": 15350000,
+      "created_at": "2026-02-02 14:28:21"
+    },
+    {
+      "id": 75,
+      "date": "2026-01-02",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 15050000,
+      "sell_price": 15350000,
+      "created_at": "2026-02-02 14:28:21"
+    },
+    {
+      "id": 76,
+      "date": "2026-01-02",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 15040000,
+      "sell_price": 15340000,
+      "created_at": "2026-02-02 14:28:21"
+    },
+    {
+      "id": 77,
+      "date": "2026-01-02",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 14900000,
+      "sell_price": 15280000,
+      "created_at": "2026-02-02 14:28:21"
+    },
+    {
+      "id": 78,
+      "date": "2026-01-02",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 14890000,
+      "sell_price": 15270000,
+      "created_at": "2026-02-02 14:28:21"
+    },
+    {
+      "id": 79,
+      "date": "2026-01-02",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 14751000,
+      "sell_price": 15127200,
+      "created_at": "2026-02-02 14:28:21"
+    },
+    {
+      "id": 80,
+      "date": "2026-01-02",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 14602000,
+      "sell_price": 14974400,
+      "created_at": "2026-02-02 14:28:21"
+    },
+    {
+      "id": 81,
+      "date": "2026-01-02",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 14800000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:21"
+    },
+    {
+      "id": 82,
+      "date": "2026-01-02",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 14790000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:21"
+    },
+    {
+      "id": 83,
+      "date": "2026-01-02",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 280600,
+      "sell_price": 289300,
+      "created_at": "2026-02-02 14:28:21"
+    },
+    {
+      "id": 84,
+      "date": "2026-01-02",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 280600,
+      "sell_price": 330100,
+      "created_at": "2026-02-02 14:28:21"
+    },
+    {
+      "id": 85,
+      "date": "2026-01-03",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 15080000,
+      "sell_price": 15280000,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 86,
+      "date": "2026-01-03",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 14980000,
+      "sell_price": 15280000,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 87,
+      "date": "2026-01-03",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 14980000,
+      "sell_price": 15280000,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 88,
+      "date": "2026-01-03",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 14970000,
+      "sell_price": 15270000,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 89,
+      "date": "2026-01-03",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 14850000,
+      "sell_price": 15200000,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 90,
+      "date": "2026-01-03",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 14840000,
+      "sell_price": 15190000,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 91,
+      "date": "2026-01-03",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 14701500,
+      "sell_price": 15048000,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 92,
+      "date": "2026-01-03",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 14553000,
+      "sell_price": 14896000,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 93,
+      "date": "2026-01-03",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 14700000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 94,
+      "date": "2026-01-03",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 14690000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 95,
+      "date": "2026-01-03",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 273800,
+      "sell_price": 282300,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 96,
+      "date": "2026-01-03",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 273800,
+      "sell_price": 322100,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 97,
+      "date": "2026-01-04",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 15080000,
+      "sell_price": 15280000,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 98,
+      "date": "2026-01-04",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 14980000,
+      "sell_price": 15280000,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 99,
+      "date": "2026-01-04",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 14980000,
+      "sell_price": 15280000,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 100,
+      "date": "2026-01-04",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 14970000,
+      "sell_price": 15270000,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 101,
+      "date": "2026-01-04",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 14850000,
+      "sell_price": 15200000,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 102,
+      "date": "2026-01-04",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 14840000,
+      "sell_price": 15190000,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 103,
+      "date": "2026-01-04",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 14701500,
+      "sell_price": 15048000,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 104,
+      "date": "2026-01-04",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 14553000,
+      "sell_price": 14896000,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 105,
+      "date": "2026-01-04",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 14700000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 106,
+      "date": "2026-01-04",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 14690000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 107,
+      "date": "2026-01-04",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 273800,
+      "sell_price": 282300,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 108,
+      "date": "2026-01-04",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 273800,
+      "sell_price": 322100,
+      "created_at": "2026-02-02 14:28:22"
+    },
+    {
+      "id": 109,
+      "date": "2026-01-05",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 15430000,
+      "sell_price": 15680000,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 110,
+      "date": "2026-01-05",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 15200000,
+      "sell_price": 15500000,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 111,
+      "date": "2026-01-05",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 15200000,
+      "sell_price": 15500000,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 112,
+      "date": "2026-01-05",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 15190000,
+      "sell_price": 15490000,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 113,
+      "date": "2026-01-05",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 15040000,
+      "sell_price": 15440000,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 114,
+      "date": "2026-01-05",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 15030000,
+      "sell_price": 15430000,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 115,
+      "date": "2026-01-05",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 14889600,
+      "sell_price": 15285600,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 116,
+      "date": "2026-01-05",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 14739200,
+      "sell_price": 15131200,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 117,
+      "date": "2026-01-05",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 15000000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 118,
+      "date": "2026-01-05",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 14990000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 119,
+      "date": "2026-01-05",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 285100,
+      "sell_price": 293900,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 120,
+      "date": "2026-01-05",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 285100,
+      "sell_price": 335400,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 121,
+      "date": "2026-01-06",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 15600000,
+      "sell_price": 15800000,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 122,
+      "date": "2026-01-06",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 15300000,
+      "sell_price": 15600000,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 123,
+      "date": "2026-01-06",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 15300000,
+      "sell_price": 15600000,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 124,
+      "date": "2026-01-06",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 15290000,
+      "sell_price": 15590000,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 125,
+      "date": "2026-01-06",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 15170000,
+      "sell_price": 15570000,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 126,
+      "date": "2026-01-06",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 15160000,
+      "sell_price": 15560000,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 127,
+      "date": "2026-01-06",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 15018300,
+      "sell_price": 15414300,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 128,
+      "date": "2026-01-06",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 14866600,
+      "sell_price": 15258600,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 129,
+      "date": "2026-01-06",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 15000000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 130,
+      "date": "2026-01-06",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 14990000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 131,
+      "date": "2026-01-06",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 293400,
+      "sell_price": 302500,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 132,
+      "date": "2026-01-06",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 293400,
+      "sell_price": 345200,
+      "created_at": "2026-02-02 14:28:23"
+    },
+    {
+      "id": 133,
+      "date": "2026-01-07",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 15610000,
+      "sell_price": 15810000,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 134,
+      "date": "2026-01-07",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 15380000,
+      "sell_price": 15680000,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 135,
+      "date": "2026-01-07",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 15380000,
+      "sell_price": 15680000,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 136,
+      "date": "2026-01-07",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 15370000,
+      "sell_price": 15670000,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 137,
+      "date": "2026-01-07",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 15350000,
+      "sell_price": 15650000,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 138,
+      "date": "2026-01-07",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 15340000,
+      "sell_price": 15640000,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 139,
+      "date": "2026-01-07",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 15196500,
+      "sell_price": 15493500,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 140,
+      "date": "2026-01-07",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 15043000,
+      "sell_price": 15337000,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 141,
+      "date": "2026-01-07",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 14950000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 142,
+      "date": "2026-01-07",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 14940000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 143,
+      "date": "2026-01-07",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 298700,
+      "sell_price": 307900,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 144,
+      "date": "2026-01-07",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 298700,
+      "sell_price": 351400,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 145,
+      "date": "2026-01-08",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 15520000,
+      "sell_price": 15720000,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 146,
+      "date": "2026-01-08",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 15330000,
+      "sell_price": 15630000,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 147,
+      "date": "2026-01-08",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 15330000,
+      "sell_price": 15630000,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 148,
+      "date": "2026-01-08",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 15320000,
+      "sell_price": 15620000,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 149,
+      "date": "2026-01-08",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 15280000,
+      "sell_price": 15580000,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 150,
+      "date": "2026-01-08",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 15270000,
+      "sell_price": 15570000,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 151,
+      "date": "2026-01-08",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 15127200,
+      "sell_price": 15424200,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 152,
+      "date": "2026-01-08",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 14974400,
+      "sell_price": 15268400,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 153,
+      "date": "2026-01-08",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 14950000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 154,
+      "date": "2026-01-08",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 14940000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 155,
+      "date": "2026-01-08",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 285900,
+      "sell_price": 294700,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 156,
+      "date": "2026-01-08",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 285900,
+      "sell_price": 336400,
+      "created_at": "2026-02-02 14:28:24"
+    },
+    {
+      "id": 157,
+      "date": "2026-01-09",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 15580000,
+      "sell_price": 15830000,
+      "created_at": "2026-02-02 14:28:25"
+    },
+    {
+      "id": 158,
+      "date": "2026-01-09",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 15400000,
+      "sell_price": 15700000,
+      "created_at": "2026-02-02 14:28:25"
+    },
+    {
+      "id": 159,
+      "date": "2026-01-09",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 15400000,
+      "sell_price": 15700000,
+      "created_at": "2026-02-02 14:28:25"
+    },
+    {
+      "id": 160,
+      "date": "2026-01-09",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 15390000,
+      "sell_price": 15690000,
+      "created_at": "2026-02-02 14:28:25"
+    },
+    {
+      "id": 161,
+      "date": "2026-01-09",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 15300000,
+      "sell_price": 15600000,
+      "created_at": "2026-02-02 14:28:25"
+    },
+    {
+      "id": 162,
+      "date": "2026-01-09",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 15290000,
+      "sell_price": 15590000,
+      "created_at": "2026-02-02 14:28:25"
+    },
+    {
+      "id": 163,
+      "date": "2026-01-09",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 15147000,
+      "sell_price": 15444000,
+      "created_at": "2026-02-02 14:28:25"
+    },
+    {
+      "id": 164,
+      "date": "2026-01-09",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 14994000,
+      "sell_price": 15288000,
+      "created_at": "2026-02-02 14:28:25"
+    },
+    {
+      "id": 165,
+      "date": "2026-01-09",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 14950000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:25"
+    },
+    {
+      "id": 166,
+      "date": "2026-01-09",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 14940000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:25"
+    },
+    {
+      "id": 167,
+      "date": "2026-01-09",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 293100,
+      "sell_price": 302200,
+      "created_at": "2026-02-02 14:28:25"
+    },
+    {
+      "id": 168,
+      "date": "2026-01-09",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 293100,
+      "sell_price": 344800,
+      "created_at": "2026-02-02 14:28:25"
+    },
+    {
+      "id": 169,
+      "date": "2026-01-10",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 15730000,
+      "sell_price": 15980000,
+      "created_at": "2026-02-02 14:28:25"
+    },
+    {
+      "id": 170,
+      "date": "2026-01-10",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 15500000,
+      "sell_price": 15800000,
+      "created_at": "2026-02-02 14:28:25"
+    },
+    {
+      "id": 171,
+      "date": "2026-01-10",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 15500000,
+      "sell_price": 15800000,
+      "created_at": "2026-02-02 14:28:25"
+    },
+    {
+      "id": 172,
+      "date": "2026-01-10",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 15490000,
+      "sell_price": 15790000,
+      "created_at": "2026-02-02 14:28:25"
+    },
+    {
+      "id": 173,
+      "date": "2026-01-10",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 15450000,
+      "sell_price": 15750000,
+      "created_at": "2026-02-02 14:28:25"
+    },
+    {
+      "id": 174,
+      "date": "2026-01-10",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 15440000,
+      "sell_price": 15740000,
+      "created_at": "2026-02-02 14:28:25"
+    },
+    {
+      "id": 175,
+      "date": "2026-01-10",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 15295500,
+      "sell_price": 15592500,
+      "created_at": "2026-02-02 14:28:25"
+    },
+    {
+      "id": 176,
+      "date": "2026-01-10",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 15141000,
+      "sell_price": 15435000,
+      "created_at": "2026-02-02 14:28:25"
+    },
+    {
+      "id": 177,
+      "date": "2026-01-10",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 15000000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:25"
+    },
+    {
+      "id": 178,
+      "date": "2026-01-10",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 14990000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:26"
+    },
+    {
+      "id": 179,
+      "date": "2026-01-10",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 300500,
+      "sell_price": 309800,
+      "created_at": "2026-02-02 14:28:26"
+    },
+    {
+      "id": 180,
+      "date": "2026-01-10",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 300500,
+      "sell_price": 353500,
+      "created_at": "2026-02-02 14:28:26"
+    },
+    {
+      "id": 181,
+      "date": "2026-01-11",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 15730000,
+      "sell_price": 15980000,
+      "created_at": "2026-02-02 14:28:26"
+    },
+    {
+      "id": 182,
+      "date": "2026-01-11",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 15500000,
+      "sell_price": 15800000,
+      "created_at": "2026-02-02 14:28:26"
+    },
+    {
+      "id": 183,
+      "date": "2026-01-11",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 15500000,
+      "sell_price": 15800000,
+      "created_at": "2026-02-02 14:28:26"
+    },
+    {
+      "id": 184,
+      "date": "2026-01-11",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 15490000,
+      "sell_price": 15790000,
+      "created_at": "2026-02-02 14:28:26"
+    },
+    {
+      "id": 185,
+      "date": "2026-01-11",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 15450000,
+      "sell_price": 15750000,
+      "created_at": "2026-02-02 14:28:26"
+    },
+    {
+      "id": 186,
+      "date": "2026-01-11",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 15440000,
+      "sell_price": 15740000,
+      "created_at": "2026-02-02 14:28:26"
+    },
+    {
+      "id": 187,
+      "date": "2026-01-11",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 15295500,
+      "sell_price": 15592500,
+      "created_at": "2026-02-02 14:28:26"
+    },
+    {
+      "id": 188,
+      "date": "2026-01-11",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 15141000,
+      "sell_price": 15435000,
+      "created_at": "2026-02-02 14:28:26"
+    },
+    {
+      "id": 189,
+      "date": "2026-01-11",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 15000000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:26"
+    },
+    {
+      "id": 190,
+      "date": "2026-01-11",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 14990000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:26"
+    },
+    {
+      "id": 191,
+      "date": "2026-01-11",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 300500,
+      "sell_price": 309800,
+      "created_at": "2026-02-02 14:28:26"
+    },
+    {
+      "id": 192,
+      "date": "2026-01-11",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 300500,
+      "sell_price": 353500,
+      "created_at": "2026-02-02 14:28:26"
+    },
+    {
+      "id": 193,
+      "date": "2026-01-12",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 15950000,
+      "sell_price": 16200000,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 194,
+      "date": "2026-01-12",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 15700000,
+      "sell_price": 16000000,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 195,
+      "date": "2026-01-12",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 15700000,
+      "sell_price": 16000000,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 196,
+      "date": "2026-01-12",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 15690000,
+      "sell_price": 15990000,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 197,
+      "date": "2026-01-12",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 15650000,
+      "sell_price": 15950000,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 198,
+      "date": "2026-01-12",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 15640000,
+      "sell_price": 15940000,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 199,
+      "date": "2026-01-12",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 15493500,
+      "sell_price": 15790500,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 200,
+      "date": "2026-01-12",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 15337000,
+      "sell_price": 15631000,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 201,
+      "date": "2026-01-12",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 15100000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 202,
+      "date": "2026-01-12",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 15090000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 203,
+      "date": "2026-01-12",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 315600,
+      "sell_price": 325400,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 204,
+      "date": "2026-01-12",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 315600,
+      "sell_price": 371300,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 205,
+      "date": "2026-01-13",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 15950000,
+      "sell_price": 16200000,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 206,
+      "date": "2026-01-13",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 15730000,
+      "sell_price": 16030000,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 207,
+      "date": "2026-01-13",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 15730000,
+      "sell_price": 16030000,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 208,
+      "date": "2026-01-13",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 15720000,
+      "sell_price": 16020000,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 209,
+      "date": "2026-01-13",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 15650000,
+      "sell_price": 15950000,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 210,
+      "date": "2026-01-13",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 15640000,
+      "sell_price": 15940000,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 211,
+      "date": "2026-01-13",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 15493500,
+      "sell_price": 15790500,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 212,
+      "date": "2026-01-13",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 15337000,
+      "sell_price": 15631000,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 213,
+      "date": "2026-01-13",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 15130000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 214,
+      "date": "2026-01-13",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 15120000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 215,
+      "date": "2026-01-13",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 321600,
+      "sell_price": 331500,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 216,
+      "date": "2026-01-13",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 321600,
+      "sell_price": 378400,
+      "created_at": "2026-02-02 14:28:27"
+    },
+    {
+      "id": 217,
+      "date": "2026-01-14",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 16100000,
+      "sell_price": 16350000,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 218,
+      "date": "2026-01-14",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 15850000,
+      "sell_price": 16150000,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 219,
+      "date": "2026-01-14",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 15850000,
+      "sell_price": 16150000,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 220,
+      "date": "2026-01-14",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 15840000,
+      "sell_price": 16140000,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 221,
+      "date": "2026-01-14",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 15790000,
+      "sell_price": 16090000,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 222,
+      "date": "2026-01-14",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 15780000,
+      "sell_price": 16080000,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 223,
+      "date": "2026-01-14",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 15632100,
+      "sell_price": 15929100,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 224,
+      "date": "2026-01-14",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 15474200,
+      "sell_price": 15768200,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 225,
+      "date": "2026-01-14",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 15250000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 226,
+      "date": "2026-01-14",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 15240000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 227,
+      "date": "2026-01-14",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 340900,
+      "sell_price": 351400,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 228,
+      "date": "2026-01-14",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 340900,
+      "sell_price": 401100,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 229,
+      "date": "2026-01-15",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 16000000,
+      "sell_price": 16280000,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 230,
+      "date": "2026-01-15",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 15800000,
+      "sell_price": 16100000,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 231,
+      "date": "2026-01-15",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 15800000,
+      "sell_price": 16100000,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 232,
+      "date": "2026-01-15",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 15790000,
+      "sell_price": 16090000,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 233,
+      "date": "2026-01-15",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 15700000,
+      "sell_price": 16000000,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 234,
+      "date": "2026-01-15",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 15690000,
+      "sell_price": 15990000,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 235,
+      "date": "2026-01-15",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 15543000,
+      "sell_price": 15840000,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 236,
+      "date": "2026-01-15",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 15386000,
+      "sell_price": 15680000,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 237,
+      "date": "2026-01-15",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 15200000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 238,
+      "date": "2026-01-15",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 15190000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 239,
+      "date": "2026-01-15",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 343100,
+      "sell_price": 353700,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 240,
+      "date": "2026-01-15",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 343100,
+      "sell_price": 403600,
+      "created_at": "2026-02-02 14:28:28"
+    },
+    {
+      "id": 241,
+      "date": "2026-01-16",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 16000000,
+      "sell_price": 16280000,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 242,
+      "date": "2026-01-16",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 15800000,
+      "sell_price": 16100000,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 243,
+      "date": "2026-01-16",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 15800000,
+      "sell_price": 16100000,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 244,
+      "date": "2026-01-16",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 15790000,
+      "sell_price": 16090000,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 245,
+      "date": "2026-01-16",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 15700000,
+      "sell_price": 16000000,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 246,
+      "date": "2026-01-16",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 15690000,
+      "sell_price": 15990000,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 247,
+      "date": "2026-01-16",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 15543000,
+      "sell_price": 15840000,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 248,
+      "date": "2026-01-16",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 15386000,
+      "sell_price": 15680000,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 249,
+      "date": "2026-01-16",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 15200000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 250,
+      "date": "2026-01-16",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 15190000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 251,
+      "date": "2026-01-16",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 343500,
+      "sell_price": 354100,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 252,
+      "date": "2026-01-16",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 343500,
+      "sell_price": 404100,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 253,
+      "date": "2026-01-17",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 16000000,
+      "sell_price": 16280000,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 254,
+      "date": "2026-01-17",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 15800000,
+      "sell_price": 16100000,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 255,
+      "date": "2026-01-17",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 15800000,
+      "sell_price": 16100000,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 256,
+      "date": "2026-01-17",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 15790000,
+      "sell_price": 16090000,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 257,
+      "date": "2026-01-17",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 15700000,
+      "sell_price": 16000000,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 258,
+      "date": "2026-01-17",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 15690000,
+      "sell_price": 15990000,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 259,
+      "date": "2026-01-17",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 15543000,
+      "sell_price": 15840000,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 260,
+      "date": "2026-01-17",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 15386000,
+      "sell_price": 15680000,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 261,
+      "date": "2026-01-17",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 15150000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 262,
+      "date": "2026-01-17",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 15140000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 263,
+      "date": "2026-01-17",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 339000,
+      "sell_price": 349500,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 264,
+      "date": "2026-01-17",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 339000,
+      "sell_price": 398800,
+      "created_at": "2026-02-02 14:28:29"
+    },
+    {
+      "id": 265,
+      "date": "2026-01-18",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 16000000,
+      "sell_price": 16280000,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 266,
+      "date": "2026-01-18",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 15800000,
+      "sell_price": 16100000,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 267,
+      "date": "2026-01-18",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 15800000,
+      "sell_price": 16100000,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 268,
+      "date": "2026-01-18",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 15790000,
+      "sell_price": 16090000,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 269,
+      "date": "2026-01-18",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 15700000,
+      "sell_price": 16000000,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 270,
+      "date": "2026-01-18",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 15690000,
+      "sell_price": 15990000,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 271,
+      "date": "2026-01-18",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 15543000,
+      "sell_price": 15840000,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 272,
+      "date": "2026-01-18",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 15386000,
+      "sell_price": 15680000,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 273,
+      "date": "2026-01-18",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 15150000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 274,
+      "date": "2026-01-18",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 15140000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 275,
+      "date": "2026-01-18",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 339000,
+      "sell_price": 349500,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 276,
+      "date": "2026-01-18",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 339000,
+      "sell_price": 398800,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 277,
+      "date": "2026-01-19",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 16200000,
+      "sell_price": 16500000,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 278,
+      "date": "2026-01-19",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 16000000,
+      "sell_price": 16300000,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 279,
+      "date": "2026-01-19",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 16000000,
+      "sell_price": 16300000,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 280,
+      "date": "2026-01-19",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 15990000,
+      "sell_price": 16290000,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 281,
+      "date": "2026-01-19",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 15800000,
+      "sell_price": 16200000,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 282,
+      "date": "2026-01-19",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 15790000,
+      "sell_price": 16190000,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 283,
+      "date": "2026-01-19",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 15642000,
+      "sell_price": 16038000,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 284,
+      "date": "2026-01-19",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 15484000,
+      "sell_price": 15876000,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 285,
+      "date": "2026-01-19",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 15300000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 286,
+      "date": "2026-01-19",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 15290000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 287,
+      "date": "2026-01-19",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 350600,
+      "sell_price": 361400,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 288,
+      "date": "2026-01-19",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 350600,
+      "sell_price": 412500,
+      "created_at": "2026-02-02 14:28:30"
+    },
+    {
+      "id": 289,
+      "date": "2026-01-20",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 16350000,
+      "sell_price": 16610000,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 290,
+      "date": "2026-01-20",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 16150000,
+      "sell_price": 16450000,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 291,
+      "date": "2026-01-20",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 16150000,
+      "sell_price": 16450000,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 292,
+      "date": "2026-01-20",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 16140000,
+      "sell_price": 16440000,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 293,
+      "date": "2026-01-20",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 15950000,
+      "sell_price": 16350000,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 294,
+      "date": "2026-01-20",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 15940000,
+      "sell_price": 16340000,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 295,
+      "date": "2026-01-20",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 15790500,
+      "sell_price": 16186500,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 296,
+      "date": "2026-01-20",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 15631000,
+      "sell_price": 16023000,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 297,
+      "date": "2026-01-20",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 15550000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 298,
+      "date": "2026-01-20",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 15540000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 299,
+      "date": "2026-01-20",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 357700,
+      "sell_price": 368800,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 300,
+      "date": "2026-01-20",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 357700,
+      "sell_price": 420800,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 301,
+      "date": "2026-01-21",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 16750000,
+      "sell_price": 17000000,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 302,
+      "date": "2026-01-21",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 16600000,
+      "sell_price": 16900000,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 303,
+      "date": "2026-01-21",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 16600000,
+      "sell_price": 16900000,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 304,
+      "date": "2026-01-21",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 16590000,
+      "sell_price": 16890000,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 305,
+      "date": "2026-01-21",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 16430000,
+      "sell_price": 16830000,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 306,
+      "date": "2026-01-21",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 16420000,
+      "sell_price": 16820000,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 307,
+      "date": "2026-01-21",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 16265700,
+      "sell_price": 16661700,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 308,
+      "date": "2026-01-21",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 16101400,
+      "sell_price": 16493400,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 309,
+      "date": "2026-01-21",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 15950000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 310,
+      "date": "2026-01-21",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 15940000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 311,
+      "date": "2026-01-21",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 358800,
+      "sell_price": 369900,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 312,
+      "date": "2026-01-21",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 358800,
+      "sell_price": 422100,
+      "created_at": "2026-02-02 14:28:31"
+    },
+    {
+      "id": 313,
+      "date": "2026-01-22",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 16660000,
+      "sell_price": 16930000,
+      "created_at": "2026-02-02 14:28:32"
+    },
+    {
+      "id": 314,
+      "date": "2026-01-22",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 16520000,
+      "sell_price": 16820000,
+      "created_at": "2026-02-02 14:28:32"
+    },
+    {
+      "id": 315,
+      "date": "2026-01-22",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 16520000,
+      "sell_price": 16820000,
+      "created_at": "2026-02-02 14:28:32"
+    },
+    {
+      "id": 316,
+      "date": "2026-01-22",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 16510000,
+      "sell_price": 16810000,
+      "created_at": "2026-02-02 14:28:32"
+    },
+    {
+      "id": 317,
+      "date": "2026-01-22",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 16350000,
+      "sell_price": 16750000,
+      "created_at": "2026-02-02 14:28:32"
+    },
+    {
+      "id": 318,
+      "date": "2026-01-22",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 16340000,
+      "sell_price": 16740000,
+      "created_at": "2026-02-02 14:28:32"
+    },
+    {
+      "id": 319,
+      "date": "2026-01-22",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 16186500,
+      "sell_price": 16582500,
+      "created_at": "2026-02-02 14:28:32"
+    },
+    {
+      "id": 320,
+      "date": "2026-01-22",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 16023000,
+      "sell_price": 16415000,
+      "created_at": "2026-02-02 14:28:32"
+    },
+    {
+      "id": 321,
+      "date": "2026-01-22",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 15800000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:32"
+    },
+    {
+      "id": 322,
+      "date": "2026-01-22",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 15790000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:32"
+    },
+    {
+      "id": 323,
+      "date": "2026-01-22",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 352400,
+      "sell_price": 363300,
+      "created_at": "2026-02-02 14:28:32"
+    },
+    {
+      "id": 324,
+      "date": "2026-01-22",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 352400,
+      "sell_price": 414600,
+      "created_at": "2026-02-02 14:28:32"
+    },
+    {
+      "id": 325,
+      "date": "2026-01-23",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 16950000,
+      "sell_price": 17220000,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 326,
+      "date": "2026-01-23",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 16870000,
+      "sell_price": 17170000,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 327,
+      "date": "2026-01-23",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 16870000,
+      "sell_price": 17170000,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 328,
+      "date": "2026-01-23",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 16860000,
+      "sell_price": 17160000,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 329,
+      "date": "2026-01-23",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 16800000,
+      "sell_price": 17100000,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 330,
+      "date": "2026-01-23",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 16790000,
+      "sell_price": 17090000,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 331,
+      "date": "2026-01-23",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 16632000,
+      "sell_price": 16929000,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 332,
+      "date": "2026-01-23",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 16464000,
+      "sell_price": 16758000,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 333,
+      "date": "2026-01-23",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 16150000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 334,
+      "date": "2026-01-23",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 16140000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 335,
+      "date": "2026-01-23",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 372700,
+      "sell_price": 384200,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 336,
+      "date": "2026-01-23",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 372700,
+      "sell_price": 438500,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 337,
+      "date": "2026-01-24",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 17150000,
+      "sell_price": 17430000,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 338,
+      "date": "2026-01-24",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 17050000,
+      "sell_price": 17350000,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 339,
+      "date": "2026-01-24",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 17050000,
+      "sell_price": 17350000,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 340,
+      "date": "2026-01-24",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 17040000,
+      "sell_price": 17340000,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 341,
+      "date": "2026-01-24",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 16800000,
+      "sell_price": 17200000,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 342,
+      "date": "2026-01-24",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 16790000,
+      "sell_price": 17190000,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 343,
+      "date": "2026-01-24",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 16632000,
+      "sell_price": 17028000,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 344,
+      "date": "2026-01-24",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 16464000,
+      "sell_price": 16856000,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 345,
+      "date": "2026-01-24",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 16170000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 346,
+      "date": "2026-01-24",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 16160000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 347,
+      "date": "2026-01-24",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 388200,
+      "sell_price": 400200,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 348,
+      "date": "2026-01-24",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 388200,
+      "sell_price": 456700,
+      "created_at": "2026-02-02 14:28:33"
+    },
+    {
+      "id": 349,
+      "date": "2026-01-25",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 17150000,
+      "sell_price": 17430000,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 350,
+      "date": "2026-01-25",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 17050000,
+      "sell_price": 17350000,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 351,
+      "date": "2026-01-25",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 17050000,
+      "sell_price": 17350000,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 352,
+      "date": "2026-01-25",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 17040000,
+      "sell_price": 17340000,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 353,
+      "date": "2026-01-25",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 16800000,
+      "sell_price": 17200000,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 354,
+      "date": "2026-01-25",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 16790000,
+      "sell_price": 17190000,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 355,
+      "date": "2026-01-25",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 16632000,
+      "sell_price": 17028000,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 356,
+      "date": "2026-01-25",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 16464000,
+      "sell_price": 16856000,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 357,
+      "date": "2026-01-25",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 16170000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 358,
+      "date": "2026-01-25",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 16160000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 359,
+      "date": "2026-01-25",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 388200,
+      "sell_price": 400200,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 360,
+      "date": "2026-01-25",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 388200,
+      "sell_price": 456700,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 361,
+      "date": "2026-01-26",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 17450000,
+      "sell_price": 17700000,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 362,
+      "date": "2026-01-26",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 17350000,
+      "sell_price": 17650000,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 363,
+      "date": "2026-01-26",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 17350000,
+      "sell_price": 17650000,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 364,
+      "date": "2026-01-26",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 17340000,
+      "sell_price": 17640000,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 365,
+      "date": "2026-01-26",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 17200000,
+      "sell_price": 17600000,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 366,
+      "date": "2026-01-26",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 17190000,
+      "sell_price": 17590000,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 367,
+      "date": "2026-01-26",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 17028000,
+      "sell_price": 17424000,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 368,
+      "date": "2026-01-26",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 16856000,
+      "sell_price": 17248000,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 369,
+      "date": "2026-01-26",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 16650000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 370,
+      "date": "2026-01-26",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 16640000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 371,
+      "date": "2026-01-26",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 411200,
+      "sell_price": 423900,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 372,
+      "date": "2026-01-26",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 411200,
+      "sell_price": 483800,
+      "created_at": "2026-02-02 14:28:34"
+    },
+    {
+      "id": 373,
+      "date": "2026-01-27",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 17450000,
+      "sell_price": 17700000,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 374,
+      "date": "2026-01-27",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 17350000,
+      "sell_price": 17650000,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 375,
+      "date": "2026-01-27",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 17350000,
+      "sell_price": 17650000,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 376,
+      "date": "2026-01-27",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 17340000,
+      "sell_price": 17640000,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 377,
+      "date": "2026-01-27",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 17200000,
+      "sell_price": 17600000,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 378,
+      "date": "2026-01-27",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 17190000,
+      "sell_price": 17590000,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 379,
+      "date": "2026-01-27",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 17028000,
+      "sell_price": 17424000,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 380,
+      "date": "2026-01-27",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 16856000,
+      "sell_price": 17248000,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 381,
+      "date": "2026-01-27",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 16680000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 382,
+      "date": "2026-01-27",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 16670000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 383,
+      "date": "2026-01-27",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 418300,
+      "sell_price": 431200,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 384,
+      "date": "2026-01-27",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 418300,
+      "sell_price": 492100,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 385,
+      "date": "2026-01-28",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 18010000,
+      "sell_price": 18320000,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 386,
+      "date": "2026-01-28",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 17990000,
+      "sell_price": 18290000,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 387,
+      "date": "2026-01-28",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 17990000,
+      "sell_price": 18290000,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 388,
+      "date": "2026-01-28",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 17980000,
+      "sell_price": 18280000,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 389,
+      "date": "2026-01-28",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 17800000,
+      "sell_price": 18200000,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 390,
+      "date": "2026-01-28",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 17790000,
+      "sell_price": 18190000,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 391,
+      "date": "2026-01-28",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 17622000,
+      "sell_price": 18018000,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 392,
+      "date": "2026-01-28",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 17444000,
+      "sell_price": 17836000,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 393,
+      "date": "2026-01-28",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 17400000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 394,
+      "date": "2026-01-28",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 17390000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 395,
+      "date": "2026-01-28",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 420000,
+      "sell_price": 433000,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 396,
+      "date": "2026-01-28",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 420000,
+      "sell_price": 494100,
+      "created_at": "2026-02-02 14:28:35"
+    },
+    {
+      "id": 397,
+      "date": "2026-01-29",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 18660000,
+      "sell_price": 18960000,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 398,
+      "date": "2026-01-29",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 18660000,
+      "sell_price": 18960000,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 399,
+      "date": "2026-01-29",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 18660000,
+      "sell_price": 18960000,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 400,
+      "date": "2026-01-29",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 18650000,
+      "sell_price": 18950000,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 401,
+      "date": "2026-01-29",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 18400000,
+      "sell_price": 18900000,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 402,
+      "date": "2026-01-29",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 18390000,
+      "sell_price": 18890000,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 403,
+      "date": "2026-01-29",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 18216000,
+      "sell_price": 18711000,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 404,
+      "date": "2026-01-29",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 18032000,
+      "sell_price": 18522000,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 405,
+      "date": "2026-01-29",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 18300000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 406,
+      "date": "2026-01-29",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 18290000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 407,
+      "date": "2026-01-29",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 438100,
+      "sell_price": 451600,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 408,
+      "date": "2026-01-29",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 438100,
+      "sell_price": 515400,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 409,
+      "date": "2026-01-30",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 17760000,
+      "sell_price": 18100000,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 410,
+      "date": "2026-01-30",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 17730000,
+      "sell_price": 18030000,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 411,
+      "date": "2026-01-30",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 17730000,
+      "sell_price": 18030000,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 412,
+      "date": "2026-01-30",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 17720000,
+      "sell_price": 18020000,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 413,
+      "date": "2026-01-30",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 17500000,
+      "sell_price": 18000000,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 414,
+      "date": "2026-01-30",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 17490000,
+      "sell_price": 17990000,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 415,
+      "date": "2026-01-30",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 17325000,
+      "sell_price": 17820000,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 416,
+      "date": "2026-01-30",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 17150000,
+      "sell_price": 17640000,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 417,
+      "date": "2026-01-30",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 17300000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 418,
+      "date": "2026-01-30",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 17290000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 419,
+      "date": "2026-01-30",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 384800,
+      "sell_price": 396700,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 420,
+      "date": "2026-01-30",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 384800,
+      "sell_price": 452700,
+      "created_at": "2026-02-02 14:28:36"
+    },
+    {
+      "id": 421,
+      "date": "2026-01-31",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 16900000,
+      "sell_price": 17200000,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 422,
+      "date": "2026-01-31",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 16850000,
+      "sell_price": 17150000,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 423,
+      "date": "2026-01-31",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 16850000,
+      "sell_price": 17150000,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 424,
+      "date": "2026-01-31",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 16840000,
+      "sell_price": 17140000,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 425,
+      "date": "2026-01-31",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 16600000,
+      "sell_price": 17100000,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 426,
+      "date": "2026-01-31",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 16590000,
+      "sell_price": 17090000,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 427,
+      "date": "2026-01-31",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 16434000,
+      "sell_price": 16929000,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 428,
+      "date": "2026-01-31",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 16268000,
+      "sell_price": 16758000,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 429,
+      "date": "2026-01-31",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 16400000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 430,
+      "date": "2026-01-31",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 16390000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 431,
+      "date": "2026-01-31",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 317500,
+      "sell_price": 327300,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 432,
+      "date": "2026-01-31",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 317500,
+      "sell_price": 373500,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 433,
+      "date": "2026-02-01",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 16900000,
+      "sell_price": 17200000,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 434,
+      "date": "2026-02-01",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 16880000,
+      "sell_price": 17180000,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 435,
+      "date": "2026-02-01",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 16880000,
+      "sell_price": 17180000,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 436,
+      "date": "2026-02-01",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 16870000,
+      "sell_price": 17170000,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 437,
+      "date": "2026-02-01",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 16600000,
+      "sell_price": 17100000,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 438,
+      "date": "2026-02-01",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 16590000,
+      "sell_price": 17090000,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 439,
+      "date": "2026-02-01",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 16434000,
+      "sell_price": 16929000,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 440,
+      "date": "2026-02-01",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 16268000,
+      "sell_price": 16758000,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 441,
+      "date": "2026-02-01",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 16400000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 442,
+      "date": "2026-02-01",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 16390000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 443,
+      "date": "2026-02-01",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 317500,
+      "sell_price": 327300,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 444,
+      "date": "2026-02-01",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 317500,
+      "sell_price": 373500,
+      "created_at": "2026-02-02 14:28:37"
+    },
+    {
+      "id": 445,
+      "date": "2026-02-02",
+      "gold_type": "Vàng miếng SJC",
+      "buy_price": 16300000,
+      "sell_price": 16600000,
+      "created_at": "2026-02-02 14:28:38"
+    },
+    {
+      "id": 446,
+      "date": "2026-02-02",
+      "gold_type": "Nhẫn tròn Phú Quý 999.9",
+      "buy_price": 16300000,
+      "sell_price": 16600000,
+      "created_at": "2026-02-02 14:28:38"
+    },
+    {
+      "id": 447,
+      "date": "2026-02-02",
+      "gold_type": "Phú Quý 1 Lượng 999.9",
+      "buy_price": 16300000,
+      "sell_price": 16600000,
+      "created_at": "2026-02-02 14:28:38"
+    },
+    {
+      "id": 448,
+      "date": "2026-02-02",
+      "gold_type": "Phú quý 1 lượng 99.9",
+      "buy_price": 16290000,
+      "sell_price": 16590000,
+      "created_at": "2026-02-02 14:28:38"
+    },
+    {
+      "id": 449,
+      "date": "2026-02-02",
+      "gold_type": "Vàng trang sức 999.9",
+      "buy_price": 16150000,
+      "sell_price": 16550000,
+      "created_at": "2026-02-02 14:28:38"
+    },
+    {
+      "id": 450,
+      "date": "2026-02-02",
+      "gold_type": "Vàng trang sức 999",
+      "buy_price": 16140000,
+      "sell_price": 16540000,
+      "created_at": "2026-02-02 14:28:38"
+    },
+    {
+      "id": 451,
+      "date": "2026-02-02",
+      "gold_type": "Vàng trang sức 99",
+      "buy_price": 15988500,
+      "sell_price": 16384500,
+      "created_at": "2026-02-02 14:28:38"
+    },
+    {
+      "id": 452,
+      "date": "2026-02-02",
+      "gold_type": "Vàng trang sức 98",
+      "buy_price": 15827000,
+      "sell_price": 16219000,
+      "created_at": "2026-02-02 14:28:38"
+    },
+    {
+      "id": 453,
+      "date": "2026-02-02",
+      "gold_type": "Vàng 999.9 phi SJC",
+      "buy_price": 15800000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:38"
+    },
+    {
+      "id": 454,
+      "date": "2026-02-02",
+      "gold_type": "Vàng 999.0  phi SJC",
+      "buy_price": 15790000,
+      "sell_price": null,
+      "created_at": "2026-02-02 14:28:38"
+    },
+    {
+      "id": 455,
+      "date": "2026-02-02",
+      "gold_type": "Bạc thỏi Phú Quý 999 (1Kilo, 10 lượng, 5 lượng, 1 lượng)",
+      "buy_price": 309700,
+      "sell_price": 319300,
+      "created_at": "2026-02-02 14:28:38"
+    },
+    {
+      "id": 456,
+      "date": "2026-02-02",
+      "gold_type": "Đồng bạc mỹ nghệ 999",
+      "buy_price": 309700,
+      "sell_price": 364400,
+      "created_at": "2026-02-02 14:28:38"
+    }
+  ],
+  "exported_at": "2026-02-02T14:43:11.864Z",
+  "total_records": 396
+}
