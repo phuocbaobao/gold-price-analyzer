@@ -27,3 +27,6 @@ logs
 *.db
 *.db-journal
 *.db-wal
+
+# Vercel
+.vercel
